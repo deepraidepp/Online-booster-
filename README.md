@@ -6,10 +6,10 @@ class public Lalienkrishn/moderndialog/a;
 # direct methods
 .method private static a(ILandroid/content/Context;)I
     .registers 4
-
+h
     .prologue
     .line 263
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p1}, Landroid/content/Context;ú->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
